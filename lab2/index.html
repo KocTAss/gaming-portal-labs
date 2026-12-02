@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cyberpunk Wiki</title>
   <link rel="stylesheet" href="style.css">
-  <!-- Внешний файл со сценарием: функция showUnavailable() описана в нём -->
   <script src="script.js"></script>
 </head>
 <body>
@@ -14,7 +13,6 @@
     <div class="logo">CW</div>
     <div class="site-name">Cyberpunk Wiki</div>
 
-    <!-- Вызов функции из внешнего файла в атрибуте обработчика события -->
     <nav class="nav">
       <a href="#" onclick="showUnavailable('Категории'); return false;">Категории</a>
       <span class="spacer"></span>
@@ -25,8 +23,6 @@
 
   <main class="main">
 
-    <!-- Код обработчика написан прямо в атрибуте onsubmit:
-         выводится предупреждение, отправка формы отменяется (return false) -->
     <form class="search" action="#" method="get"
           onsubmit="alert('Поиск на данный момент недоступен.'); return false;">
       <input type="text" name="q" placeholder="Поиск по сайту">
