@@ -1,0 +1,246 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #222;
+    background: #fff;
+}
+
+/* Шапка */
+.header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #999;
+}
+
+h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+}
+
+.subtitle {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Две колонки: календарь и список дел */
+.layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.calendar-block {
+    flex: 0 0 420px;
+}
+
+.tasks-block {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #222;
+}
+
+/* Переход между месяцами */
+.month-nav {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.nav-button {
+    width: 36px;
+    height: 30px;
+    border: 1px solid #222;
+    background: #f0f0f0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nav-button:hover {
+    background: #e2e2e2;
+}
+
+.month-title {
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Календарь */
+table.calendar {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.calendar th {
+    padding: 6px 0;
+    border: 1px solid #999;
+    font-size: 13px;
+    font-weight: normal;
+    color: #555;
+}
+
+.calendar td {
+    width: 14.28%;
+    height: 52px;
+    border: 1px solid #ccc;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* День месяца: на него можно нажать */
+.calendar td.day {
+    cursor: pointer;
+}
+
+.calendar td.day:hover {
+    box-shadow: inset 0 0 0 1px #999;
+}
+
+/* Пустые ячейки до начала и после конца месяца */
+.calendar td.empty-cell {
+    border: 1px solid #eee;
+}
+
+/* Суббота и воскресенье */
+.calendar td.weekend {
+    color: #b00000;
+}
+
+/* Текущая дата — красный фон */
+.calendar td.today {
+    background-color: #ffbdbd;
+}
+
+/* Даты, для которых есть дела, — синяя рамка */
+.calendar td.has-tasks {
+    border: 2px solid #1c4ed8;
+}
+
+/* Выбранная дата */
+.calendar td.selected {
+    background-color: #ffe08a;
+}
+
+/* Обозначения под календарём */
+.legend {
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.legend-mark {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    vertical-align: -2px;
+    margin-right: 4px;
+}
+
+.legend-today {
+    background-color: #ffbdbd;
+    border: 1px solid #ccc;
+}
+
+.legend-tasks {
+    border: 2px solid #1c4ed8;
+}
+
+/* Список дел */
+.tasks-block h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.tasks {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tasks li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-time {
+    margin-left: 8px;
+    font-size: 12px;
+    color: #888;
+}
+
+.empty {
+    margin: 0;
+    color: #777;
+}
+
+.hint {
+    min-height: 18px;
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: #b00000;
+}
+
+/* Добавление дела */
+.add-form {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #999;
+}
+
+.add-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.add-row {
+    display: flex;
+    gap: 8px;
+}
+
+.add-form input {
+    flex: 1;
+    padding: 6px 8px;
+    border: 1px solid #222;
+    font-size: 15px;
+}
+
+.add-form button {
+    padding: 6px 14px;
+    border: 1px solid #222;
+    background: #f0f0f0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.add-form button:hover {
+    background: #e2e2e2;
+}
+
+/* Подвал */
+.footer {
+    padding: 12px 20px;
+    border-top: 1px solid #999;
+    font-size: 14px;
+    color: #555;
+}
+
+@media (max-width: 760px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .calendar-block {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+}

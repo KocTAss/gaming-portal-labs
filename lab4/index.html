@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Записная книжка — органайзер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Записная книжка — органайзер</h1>
+    <p class="subtitle">Дела по датам: календарь месяца, переход между месяцами, список дел на выбранный день</p>
+  </header>
+
+  <main class="layout">
+
+    <!-- Календарь месяца -->
+    <section class="calendar-block">
+      <div class="month-nav">
+        <button type="button" id="prevMonth" class="nav-button" title="Предыдущий месяц">&larr;</button>
+        <span id="monthTitle" class="month-title"></span>
+        <button type="button" id="nextMonth" class="nav-button" title="Следующий месяц">&rarr;</button>
+      </div>
+
+      <table class="calendar" id="calendar">
+        <thead>
+          <tr>
+            <th>Пн</th>
+            <th>Вт</th>
+            <th>Ср</th>
+            <th>Чт</th>
+            <th>Пт</th>
+            <th>Сб</th>
+            <th>Вс</th>
+          </tr>
+        </thead>
+        <tbody id="calendarBody"></tbody>
+      </table>
+
+      <p class="legend">
+        <span class="legend-mark legend-today"></span> сегодняшняя дата&nbsp;&nbsp;
+        <span class="legend-mark legend-tasks"></span> есть дела
+      </p>
+    </section>
+
+    <!-- Список дел на выбранную дату -->
+    <aside class="tasks-block">
+      <h2 id="tasksTitle">Дела на дату</h2>
+
+      <p id="tasksEmpty" class="empty">Выберите дату в календаре</p>
+      <ul id="tasksList" class="tasks"></ul>
+
+      <form id="taskForm" class="add-form">
+        <label for="taskInput">Новое дело:</label>
+        <div class="add-row">
+          <input type="text" id="taskInput" maxlength="80" placeholder="Например: сдать ЛР4">
+          <button type="submit">Добавить</button>
+        </div>
+      </form>
+
+      <p id="taskHint" class="hint"></p>
+    </aside>
+
+  </main>
+
+  <footer class="footer">
+    Всего дел в записной книжке: <span id="totalCount">0</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
