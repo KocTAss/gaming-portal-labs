@@ -1,0 +1,115 @@
+/* ============================================================
+   style-print.css — Стили для печати
+   Подключается через <link media="print">
+   ============================================================ */
+
+/* Убираем фоновые цвета и тени для экономии краски */
+*, *::before, *::after {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+/* Шапка — не фиксируется, выводится обычным потоком */
+.site-header {
+    position: static;
+    border-bottom: 2px solid #000 ;
+    padding: 10px 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-title h1 {
+    font-size: 18pt;
+}
+
+/* Навигация в шапке при печати скрыта */
+.header-nav {
+    display: none;
+}
+
+/* Убираем боковую панель */
+.sidebar-menu {
+    display: none;
+}
+
+/* Компенсация шапки не нужна */
+.page-wrapper {
+    margin-top: 0;
+    display: block;
+}
+
+/* Основной контент — полная ширина */
+.main-content {
+    width: 100%;
+    padding: 0;
+}
+
+/* Статьи — без рамок и теней */
+.content-article {
+    border: 1px solid #ccc !important;
+    margin-bottom: 20pt !important;
+    padding: 15pt !important;
+    page-break-inside: avoid !important;
+}
+
+/* Таблица — чёрно-белая */
+.data-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9pt !important;
+}
+
+.data-table caption {
+    font-size: 11pt;
+    font-weight: bold;
+    border: 1px solid #000;
+    padding: 6pt;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #000;
+    padding: 5pt 8pt;
+}
+
+/* Чётные строки — лёгкий серый для печати */
+.data-table tbody tr:nth-child(even) {
+    background-color: #e0e0e0 !important;
+}
+
+/* Медиа-элементы скрываем */
+audio, video {
+    display: none !important;
+}
+
+/* Форма при печати скрыта */
+.application-form {
+    display: none !important;
+}
+
+/* Подвал */
+.site-footer {
+    border-top: 2px solid #000;
+    padding: 10pt 0 0;
+}
+
+.footer-grid {
+    display: flex;
+    gap: 30pt;
+}
+
+/* Ссылки — показываем href */
+a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #555;
+}
+
+/* Исключаем служебные ссылки */
+a[href^="#"]::after {
+    content: "";
+}
