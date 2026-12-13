@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Umbrella Corporation | Our Business is Life Itself</title>
+
+    <!-- Значок страницы -->
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+          integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+          crossorigin="anonymous">
+
+    <!-- Собственный стилевой файл (после Bootstrap чтобы перекрывать при нужде) -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Стили для печати -->
+    <link rel="stylesheet" href="css/style-print.css" media="print">
+</head>
+<body>
+
+<!-- ===================== ШАПКА ===================== -->
+<!-- navbar Bootstrap + fixed-top для фиксации -->
+<header class="site-header navbar navbar-expand-lg navbar-dark fixed-top px-3">
+
+    <!-- 1.1 Логотип -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="assets/logo-clean.png"
+             alt="Umbrella Logo"
+             class="header-logo rounded-circle mr-2">
+        <!-- 1.2 Название -->
+        <div>
+            <span class="header-title d-block">Umbrella Corporation</span>
+            <span class="header-slogan d-block">Фармацевтика будущего</span>
+        </div>
+    </a>
+
+    <!-- Кнопка-гамбургер для мобильных (Bootstrap) -->
+    <button class="navbar-toggler ml-auto" type="button"
+            data-toggle="collapse" data-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- 1.3 Навигация в шапке -->
+    <nav class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="#mission">О корпорации</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#products">Разработки</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#stats">Результаты</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#career">Карьера</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ===================== ОБЁРТКА ===================== -->
+<div class="page-wrapper container-fluid px-0">
+    <div class="row no-gutters">
+
+        <!-- ===================== 2. БОКОВОЕ МЕНЮ ===================== -->
+        <!-- Двухуровневое меню: первый уровень — разделы <article>,
+             второй уровень — вложенные разделы <section> -->
+        <nav class="sidebar-menu col-12 col-md-3 d-none d-md-block">
+            <h3 class="sidebar-title px-3 pt-3 pb-2">Разделы портала</h3>
+
+            <ul class="portal-menu">
+                <li class="menu-article">
+                    <a href="#mission" class="menu-link">О корпорации</a>
+                    <ul class="menu-sublist">
+                        <li><a href="#mission-about">Наш бизнес — сама жизнь</a></li>
+                        <li><a href="#mission-lab">Лаборатории и разработки</a></li>
+                    </ul>
+                </li>
+                <li class="menu-article">
+                    <a href="#products" class="menu-link">Прорывные разработки</a>
+                    <ul class="menu-sublist">
+                        <li><a href="#products-serums">Восстановительные сыворотки</a></li>
+                        <li><a href="#products-media">Медиа о нас</a></li>
+                    </ul>
+                </li>
+                <li class="menu-article">
+                    <a href="#stats" class="menu-link">Результаты работы</a>
+                    <ul class="menu-sublist">
+                        <li><a href="#stats-table">Статистика исследований</a></li>
+                        <li><a href="#stats-summary">Краткие итоги</a></li>
+                    </ul>
+                </li>
+                <li class="menu-article">
+                    <a href="#career" class="menu-link">Карьера в Umbrella</a>
+                    <ul class="menu-sublist">
+                        <li><a href="#career-form">Анкета соискателя</a></li>
+                        <li><a href="#career-contacts">Как с нами связаться</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- ===================== 3. ОСНОВНАЯ ЧАСТЬ ===================== -->
+        <main class="main-content col-12 col-md-9 py-4 px-4">
+
+            <!-- ===================== СТАТЬЯ 1 ===================== -->
+            <article id="mission" class="card content-card mb-4">
+                <div class="card-body">
+                    <h2 class="card-title section-title">О корпорации</h2>
+
+                    <!-- 3.1 Раздел статьи -->
+                    <section id="mission-about" class="content-section">
+                        <h3 class="subsection-title">Наш бизнес — сама жизнь</h3>
+                        <p class="card-text">Корпорация Umbrella — крупнейший в мире
+                        фармацевтический конгломерат. Мы верим, что право на здоровье
+                        и долголетие принадлежит каждому. Наши исследовательские центры
+                        в Ракун-Сити и Париже ежедневно работают над победой над
+                        неизлечимыми болезнями.</p>
+
+                        <!-- 3.2 Дополнительный блок aside -->
+                        <aside class="info-aside mt-3">
+                            <p class="mb-0"><strong>Интересный факт:</strong> 9 из 10
+                            домашних аптечек в мире содержат продукцию Umbrella.</p>
+                        </aside>
+                    </section>
+
+                    <!-- 3.3 Раздел статьи -->
+                    <section id="mission-lab" class="content-section">
+                        <h3 class="subsection-title">Лаборатории и разработки</h3>
+                        <p class="card-text">Научная база корпорации объединяет
+                        лаборатории Ракун-Сити, Парижа и Токио. Здесь ведут работы
+                        по генной терапии, вирусологии и созданию вакцин нового
+                        поколения.</p>
+
+                        <!-- Иллюстрация -->
+                        <figure class="article-figure text-center mt-3">
+                            <img src="assets/lab-clean.jpg"
+                                 alt="Лаборатория Umbrella"
+                                 class="img-fluid rounded shadow">
+                            <figcaption class="mt-2 text-muted">
+                                Рис. 1. Наш научно-исследовательский комплекс.
+                            </figcaption>
+                        </figure>
+                    </section>
+                </div>
+            </article>
+
+            <!-- ===================== СТАТЬЯ 2 ===================== -->
+            <article id="products" class="card content-card mb-4">
+                <div class="card-body">
+                    <h2 class="card-title section-title">Прорывные разработки</h2>
+
+                    <!-- 3.1 Раздел статьи -->
+                    <section id="products-serums" class="content-section">
+                        <h3 class="subsection-title">Восстановительные сыворотки</h3>
+                        <p class="card-text">Мы представляем серию восстановительных
+                        сывороток, основанных на передовых генных манипуляциях для
+                        регенерации тканей.</p>
+
+                        <!-- Дополнительный блок aside -->
+                        <aside class="info-aside mt-3">
+                            <p class="mb-0"><strong>Примечание:</strong> сыворотки
+                            проходят клинические испытания, применение ограничено
+                            рамками исследовательских программ.</p>
+                        </aside>
+                    </section>
+
+                    <!-- 3.2 Раздел статьи -->
+                    <section id="products-media" class="content-section">
+                        <h3 class="subsection-title">Медиа о нас</h3>
+
+                        <p><strong>Приветствие президента:</strong></p>
+                        <audio controls class="w-100 mb-3">
+                            <source src="assets/welcome-message.mp3" type="audio/mpeg">
+                            Ваш браузер не поддерживает аудио.
+                        </audio>
+
+                        <p><strong>Официальный трейлер:</strong>
+                           "Who we are and what we do"</p>
+                        <div class="embed-responsive embed-responsive-16by9">
+                            <video controls class="embed-responsive-item">
+                                <source src="assets/promo-video.mp4" type="video/mp4">
+                                Ваш браузер не поддерживает видео.
+                            </video>
+                        </div>
+                    </section>
+                </div>
+            </article>
+
+            <!-- ===================== СТАТЬЯ 3 ===================== -->
+            <article id="stats" class="card content-card mb-4">
+                <div class="card-body">
+                    <h2 class="card-title section-title">Результаты работы</h2>
+
+                    <!-- 3.1 Раздел статьи: таблица -->
+                    <section id="stats-table" class="content-section">
+                        <h3 class="subsection-title">Статистика исследований
+                            (2021–2026)</h3>
+
+                        <!-- table-responsive для горизонтального скролла на мобильных -->
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-hover data-table">
+                                <caption>Показатели научно-исследовательской
+                                         деятельности по годам</caption>
+                                <thead>
+                                    <tr>
+                                        <th>Год</th>
+                                        <th>Разработок начато</th>
+                                        <th>Патентов получено</th>
+                                        <th>Испытаний проведено</th>
+                                        <th>Сотрудников (тыс.)</th>
+                                        <th>Бюджет (млрд $)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th>2021</th>
+                                        <td>142</td>
+                                        <td>38</td>
+                                        <td>560</td>
+                                        <td>84</td>
+                                        <td>12.4</td>
+                                    </tr>
+                                    <tr>
+                                        <th>2022</th>
+                                        <td>178</td>
+                                        <td>51</td>
+                                        <td>710</td>
+                                        <td>91</td>
+                                        <td>15.7</td>
+                                    </tr>
+                                    <tr>
+                                        <th>2023</th>
+                                        <td>203</td>
+                                        <td>67</td>
+                                        <td>890</td>
+                                        <td>103</td>
+                                        <td>18.2</td>
+                                    </tr>
+                                    <tr>
+                                        <th>2024</th>
+                                        <td>245</td>
+                                        <td>82</td>
+                                        <td>1050</td>
+                                        <td>118</td>
+                                        <td>21.9</td>
+                                    </tr>
+                                    <tr>
+                                        <th>2025</th>
+                                        <td>289</td>
+                                        <td>104</td>
+                                        <td>1340</td>
+                                        <td>130</td>
+                                        <td>26.3</td>
+                                    </tr>
+                                    <tr>
+                                        <th>2026</th>
+                                        <td>312</td>
+                                        <td>119</td>
+                                        <td>1520</td>
+                                        <td>145</td>
+                                        <td>30.1</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- 3.2 Раздел статьи -->
+                    <section id="stats-summary" class="content-section">
+                        <h3 class="subsection-title">Краткие итоги</h3>
+                        <p class="card-text">За пять лет число начатых разработок
+                        выросло более чем вдвое, а количество полученных патентов
+                        увеличилось втрое. Бюджет исследовательского направления
+                        вырос с 12,4 до 30,1 млрд долларов.</p>
+                        <p class="card-text">Штат научных сотрудников вырос
+                        с 84 до 145 тысяч человек.</p>
+                    </section>
+                </div>
+            </article>
+
+            <!-- ===================== СТАТЬЯ 4 ===================== -->
+            <article id="career" class="card content-card mb-4">
+                <div class="card-body">
+                    <h2 class="card-title section-title">Карьера в Umbrella</h2>
+
+                    <!-- 3.1 Раздел статьи: анкета -->
+                    <section id="career-form" class="content-section">
+                        <h3 class="subsection-title">Анкета соискателя</h3>
+                        <p class="card-text">Заполните форму, чтобы подать заявку
+                           на стажировку в отделе вирусологии.</p>
+
+                        <form action="#" method="post">
+                            <fieldset class="form-fieldset">
+                                <legend class="form-legend">
+                                    Личные данные кандидата
+                                </legend>
+
+                                <!-- Строка 1: имя + эссе -->
+                                <div class="form-group">
+                                    <label for="fio">Полное имя:</label>
+                                    <input type="text" id="fio" name="fio"
+                                           class="form-control"
+                                           required
+                                           placeholder="Альберт Вескер">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="motivation">
+                                        Почему вы выбрали Umbrella? (мини-эссе):
+                                    </label>
+                                    <textarea id="motivation" name="motivation"
+                                              class="form-control"
+                                              rows="4"></textarea>
+                                </div>
+
+                                <!-- Строка 2: числовые поля -->
+                                <div class="form-row">
+                                    <div class="form-group col-md-4">
+                                        <label for="exp">
+                                            Опыт работы в науке (лет):
+                                        </label>
+                                        <input type="number" id="exp" name="exp"
+                                               class="form-control"
+                                               min="0" max="50">
+                                    </div>
+                                    <div class="form-group col-md-4">
+                                        <label for="ambition">Уровень амбиций:</label>
+                                        <input type="range" id="ambition"
+                                               name="ambition"
+                                               class="form-control-range"
+                                               min="0" max="100">
+                                    </div>
+                                    <div class="form-group col-md-4">
+                                        <label for="start-date">
+                                            Когда готовы приступить?
+                                        </label>
+                                        <input type="date" id="start-date"
+                                               name="start-date"
+                                               class="form-control">
+                                    </div>
+                                </div>
+
+                                <!-- Строка 3: контакты -->
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <label for="tel">Контактный номер:</label>
+                                        <input type="tel" id="tel" name="tel"
+                                               class="form-control"
+                                               placeholder="+7 (999) 000-00-00">
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <label for="mail">
+                                            Корпоративная почта (желаемая):
+                                        </label>
+                                        <input type="email" id="mail" name="mail"
+                                               class="form-control"
+                                               placeholder="name@umbrella.com">
+                                    </div>
+                                </div>
+
+                                <!-- Строка 4: url + цвет -->
+                                <div class="form-row">
+                                    <div class="form-group col-md-8">
+                                        <label for="portfolio">
+                                            Ссылка на публикации (URL):
+                                        </label>
+                                        <input type="url" id="portfolio"
+                                               name="portfolio"
+                                               class="form-control">
+                                    </div>
+                                    <div class="form-group col-md-4">
+                                        <label for="lab-color">
+                                            Цвет лабораторного халата:
+                                        </label>
+                                        <input type="color" id="lab-color"
+                                               name="lab-color"
+                                               class="form-control color-input"
+                                               value="#ffffff">
+                                    </div>
+                                </div>
+
+                                <!-- Специализация -->
+                                <div class="form-group">
+                                    <label for="specialization">
+                                        Специализация:
+                                    </label>
+                                    <input list="specs" id="specialization"
+                                           name="specialization"
+                                           class="form-control">
+                                    <datalist id="specs">
+                                        <option value="Генетика">
+                                        <option value="Вирусология">
+                                        <option value="Кибернетика">
+                                        <option value="Фармакология">
+                                    </datalist>
+                                </div>
+
+                                <!-- Клятва -->
+                                <details class="employee-oath mb-3">
+                                    <summary>Прочитать клятву сотрудника</summary>
+                                    <p class="mt-2">Обещаю хранить секреты корпорации
+                                    и отдавать все силы во благо человечества.</p>
+                                </details>
+
+                                <!-- Прогресс -->
+                                <p class="d-flex align-items-center">
+                                    <span class="mr-2">Заполнение анкеты:</span>
+                                    <meter value="0.7" class="form-meter">70%</meter>
+                                </p>
+
+                                <button type="submit" class="btn btn-submit">
+                                    ОТПРАВИТЬ РЕЗЮМЕ
+                                </button>
+                            </fieldset>
+                        </form>
+                    </section>
+
+                    <!-- 3.2 Раздел статьи -->
+                    <section id="career-contacts" class="content-section">
+                        <h3 class="subsection-title">Как с нами связаться</h3>
+                        <p class="card-text">Отдел подбора персонала принимает
+                        заявки по адресу hr@umbrella.com. Рассмотрение анкеты
+                        занимает до десяти рабочих дней.</p>
+                        <ul class="card-text">
+                            <li>Телефон отдела кадров: +1 (800) UMBRELLA</li>
+                            <li>Адрес: Raccoon City, USA</li>
+                        </ul>
+                    </section>
+                </div>
+            </article>
+
+        </main>
+    </div>
+</div>
+
+<!-- ===================== 4. ПОДВАЛ ===================== -->
+<footer class="site-footer py-4 px-4">
+    <div class="row">
+        <section class="footer-section col-12 col-md-4 mb-3">
+            <h4 class="footer-heading">О филиалах</h4>
+            <ul class="list-unstyled footer-list">
+                <li>Европейское подразделение</li>
+                <li>Raccoon City Lab</li>
+                <li>Токийский офис</li>
+            </ul>
+        </section>
+        <section class="footer-section col-12 col-md-4 mb-3">
+            <h4 class="footer-heading">Правовая информация</h4>
+            <ul class="list-unstyled footer-list">
+                <li>Этический кодекс</li>
+                <li>Патенты на вакцины</li>
+                <li>Политика конфиденциальности</li>
+            </ul>
+        </section>
+        <section class="footer-section col-12 col-md-4 mb-3">
+            <h4 class="footer-heading">Контакты</h4>
+            <ul class="list-unstyled footer-list">
+                <li>info@umbrella.com</li>
+                <li>+1 (800) UMBRELLA</li>
+                <li>Raccoon City, USA</li>
+            </ul>
+        </section>
+    </div>
+    <div class="row">
+        <div class="col-12 text-center footer-copy">
+            <p>&copy; 2026 Umbrella Corporation. Science for a comfortable life.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Библиотека jQuery (полная версия: нужны эффекты и анимация) -->
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"
+        integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
+        crossorigin="anonymous"></script>
+<!-- Bootstrap JS (нужен для гамбургер-меню) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ho+j7jyWe8Z4b3N9MV8M+yOB/oTMhYCCqpzAa2Xm8vGOJBUMLHe0j2fJO0LqxoS"
+        crossorigin="anonymous"></script>
+
+<!-- ЛР №5: собственный плагин jQuery -->
+<script src="js/jquery.center-aside.js"></script>
+<!-- ЛР №5: сценарий страницы на jQuery -->
+<script src="js/lab5.js"></script>
+</body>
+</html>
